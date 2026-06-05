@@ -1,0 +1,122 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  justify-content: center;
+  align-items: center;
+  font-family: verdana;
+  background: floralwhite;
+}
+
+main {
+  width: 300px;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  box-shadow: 0px 5px 10px rgba(0, 0, 0, 0.5);
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.body-calendar {
+  border: 3px solid #333;
+  text-align: center;
+}
+
+::placeholder {
+  text-align: left;
+  font-size: 1.2rem;
+  font-weight: bold;
+  padding: 0.5rem;
+  columns: #333;
+}
+
+table,
+button {
+  /* padding: 5px 10px; */
+  width: 40px;
+  height: 40px;
+  border: none;
+  /* border: 3px solid #333; */
+  background: #ffff;
+}
+
+.head-table {
+  margin: 0.2rem 0;
+}
+
+.input-con {
+  display: flex;
+  /* border: 2px solid #333; */
+  margin: 0;
+  padding: 0;
+}
+
+.input {
+  width: 100%;
+  color: black;
+}
+
+header,
+.input-con,
+input {
+  width: 100%;
+  border: 2px solid #333;
+}
+
+.btn-calendar {
+  border: 2px solid #333;
+}
+
+thead {
+  border: none;
+}
+
+.btns {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  margin: 0.9rem 0;
+}
+
+.head-table {
+  margin: 2rem 0;
+}
+
+table {
+  border-collapse: collapse;
+}
+
+table {
+  width: 100%;
+}
+
+tbody {
+  margin: 0.5rem 0;
+}
+
+td {
+  border: 1px solid #333;
+  width: 40px;
+  height: 40px;
+}
+
+thead,
+th {
+  border: none;
+  margin: 1rem 0;
+}
+
+.input {
+  display: flex;
+}
